@@ -1,0 +1,5 @@
+{
+  "name": "Inspection Management Platform",
+  "description": "A modern, responsive web application for managing and tracking inspections, built with React, TypeScript, and Tailwind CSS. It features a dashboard, detailed inspection lists, and forms for creating and managing inspection tasks.",
+  "requestFramePermissions": []
+}
